@@ -3,4 +3,6 @@
 // tamanho do pedaco que vai mandar para cada um (quanto mais forte a
 // maquina, maior o pedaco).
 public class PedidoDePoderComputacional extends Comunicado
-{}
+{
+    private static final long serialVersionUID = 1L;
+}

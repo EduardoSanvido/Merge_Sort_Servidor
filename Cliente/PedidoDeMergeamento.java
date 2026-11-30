@@ -5,6 +5,8 @@
 // trabalho de juntar tambem roda nos servidores).
 public class PedidoDeMergeamento extends Comunicado
 {
+    private static final long serialVersionUID = 1L;
+
     private byte[] parteA;
     private byte[] parteB;
 

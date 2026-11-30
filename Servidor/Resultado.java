@@ -4,6 +4,8 @@
 // ele terminou de fazer ("ordenacao pronta" ou "mergeamento pronto").
 public class Resultado extends Comunicado
 {
+    private static final long serialVersionUID = 1L;
+
     private byte[] vetor;
     private String tipo;
 

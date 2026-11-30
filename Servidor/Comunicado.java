@@ -5,4 +5,6 @@ import java.io.*;
 // mostrou no Fazedor de Continhas). Precisa ser Serializable para poder ser
 // mandada pelo socket com ObjectOutputStream.
 public class Comunicado implements Serializable, Cloneable
-{}
+{
+    private static final long serialVersionUID = 1L;
+}

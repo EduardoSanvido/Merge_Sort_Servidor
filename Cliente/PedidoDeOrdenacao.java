@@ -3,6 +3,8 @@
 // paralelo (o mesmo merge sort paralelo da Atividade 1).
 public class PedidoDeOrdenacao extends Comunicado
 {
+    private static final long serialVersionUID = 1L;
+
     private byte[] vetor;
 
     public PedidoDeOrdenacao (byte[] vetor)
